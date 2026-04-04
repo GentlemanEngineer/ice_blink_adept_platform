@@ -1,0 +1,146 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "/usr/lib64/ivl/system.vpi";
+:vpi_module "/usr/lib64/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib64/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib64/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib64/ivl/va_math.vpi";
+S_0x55e4f35e3ea0 .scope module, "iceblink40_example_tb" "iceblink40_example_tb" 2 3;
+ .timescale -9 -12;
+o0x7f4ed732a018 .functor BUFZ 1, C4<z>; HiZ drive
+v0x55e4f35febb0_0 .net "astb", 0 0, o0x7f4ed732a018;  0 drivers
+I0x55e4f35e1da0 .island tran;
+p0x7f4ed732a5e8 .port I0x55e4f35e1da0, v0x55e4f35fed30_0;
+v0x55e4f35fec70_0 .net8 "btn", 3 0, p0x7f4ed732a5e8;  1 drivers, strength-aware
+v0x55e4f35fed30_0 .var "btn_r", 3 0;
+v0x55e4f35fedf0_0 .var "clk", 0 0;
+o0x7f4ed732a138 .functor BUFZ 8, C4<zzzzzzzz>; HiZ drive
+v0x55e4f35fee90_0 .net "db", 7 0, o0x7f4ed732a138;  0 drivers
+o0x7f4ed732a168 .functor BUFZ 1, C4<z>; HiZ drive
+v0x55e4f35fef30_0 .net "dstb", 0 0, o0x7f4ed732a168;  0 drivers
+v0x55e4f35fefd0_0 .net "led", 3 0, L_0x55e4f35ff970;  1 drivers
+L_0x7f4ed72e1018 .functor BUFT 1, C4<1>, C4<0>, C4<0>, C4<0>;
+v0x55e4f35ff070_0 .net "ss_b", 0 0, L_0x7f4ed72e1018;  1 drivers
+o0x7f4ed732a2b8 .functor BUFZ 1, C4<z>; HiZ drive
+v0x55e4f35ff110_0 .net "waiter", 0 0, o0x7f4ed732a2b8;  0 drivers
+o0x7f4ed732a2e8 .functor BUFZ 1, C4<z>; HiZ drive
+v0x55e4f35ff1b0_0 .net "write", 0 0, o0x7f4ed732a2e8;  0 drivers
+L_0x55e4f35ff970 .concat8 [ 1 1 1 1], L_0x55e4f35ff250, L_0x55e4f35ff350, L_0x55e4f35ff420, L_0x55e4f35ff4c0;
+o0x7f4ed732a048 .functor BUFZ 1, C4<z>; HiZ drive
+p0x7f4ed732a048 .port I0x55e4f35e1da0, o0x7f4ed732a048;
+ .tranvp 4 1 0, I0x55e4f35e1da0, p0x7f4ed732a5e8 p0x7f4ed732a048;
+o0x7f4ed732a078 .functor BUFZ 1, C4<z>; HiZ drive
+p0x7f4ed732a078 .port I0x55e4f35e1da0, o0x7f4ed732a078;
+ .tranvp 4 1 1, I0x55e4f35e1da0, p0x7f4ed732a5e8 p0x7f4ed732a078;
+o0x7f4ed732a0a8 .functor BUFZ 1, C4<z>; HiZ drive
+p0x7f4ed732a0a8 .port I0x55e4f35e1da0, o0x7f4ed732a0a8;
+ .tranvp 4 1 2, I0x55e4f35e1da0, p0x7f4ed732a5e8 p0x7f4ed732a0a8;
+o0x7f4ed732a0d8 .functor BUFZ 1, C4<z>; HiZ drive
+p0x7f4ed732a0d8 .port I0x55e4f35e1da0, o0x7f4ed732a0d8;
+ .tranvp 4 1 3, I0x55e4f35e1da0, p0x7f4ed732a5e8 p0x7f4ed732a0d8;
+S_0x55e4f35e4030 .scope module, "dut" "iceblink40_example" 2 19, 3 3 0, S_0x55e4f35e3ea0;
+ .timescale -9 -12;
+    .port_info 0 /INPUT 1 "CLK_3P3_MHZ";
+    .port_info 1 /INOUT 1 "BTN1";
+    .port_info 2 /INOUT 1 "BTN2";
+    .port_info 3 /INOUT 1 "BTN3";
+    .port_info 4 /INOUT 1 "BTN4";
+    .port_info 5 /OUTPUT 1 "LED1";
+    .port_info 6 /OUTPUT 1 "LED2";
+    .port_info 7 /OUTPUT 1 "LED3";
+    .port_info 8 /OUTPUT 1 "LED4";
+    .port_info 9 /INPUT 1 "ASTB";
+    .port_info 10 /INPUT 1 "DSTB";
+    .port_info 11 /INPUT 1 "WRITE";
+    .port_info 12 /INOUT 8 "DB";
+    .port_info 13 /OUTPUT 1 "WAIT";
+    .port_info 14 /OUTPUT 1 "SS_B";
+v0x55e4f35d2dd0_0 .net "ASTB", 0 0, o0x7f4ed732a018;  alias, 0 drivers
+v0x55e4f35d2a30_0 .net8 "BTN1", 0 0, p0x7f4ed732a048;  0 drivers, strength-aware
+v0x55e4f35d2720_0 .net8 "BTN2", 0 0, p0x7f4ed732a078;  0 drivers, strength-aware
+v0x55e4f35d23e0_0 .net8 "BTN3", 0 0, p0x7f4ed732a0a8;  0 drivers, strength-aware
+v0x55e4f35fe040_0 .net8 "BTN4", 0 0, p0x7f4ed732a0d8;  0 drivers, strength-aware
+v0x55e4f35fe150_0 .net "CLK_3P3_MHZ", 0 0, v0x55e4f35fedf0_0;  1 drivers
+v0x55e4f35fe210_0 .net "DB", 7 0, o0x7f4ed732a138;  alias, 0 drivers
+v0x55e4f35fe2f0_0 .net "DSTB", 0 0, o0x7f4ed732a168;  alias, 0 drivers
+v0x55e4f35fe3b0_0 .net "LED1", 0 0, L_0x55e4f35ff250;  1 drivers
+v0x55e4f35fe470_0 .net "LED2", 0 0, L_0x55e4f35ff350;  1 drivers
+v0x55e4f35fe530_0 .net "LED3", 0 0, L_0x55e4f35ff420;  1 drivers
+v0x55e4f35fe5f0_0 .net "LED4", 0 0, L_0x55e4f35ff4c0;  1 drivers
+v0x55e4f35fe6b0_0 .var "LEDR", 3 0;
+v0x55e4f35fe790_0 .net "SS_B", 0 0, L_0x7f4ed72e1018;  alias, 1 drivers
+v0x55e4f35fe850_0 .net "WAIT", 0 0, o0x7f4ed732a2b8;  alias, 0 drivers
+v0x55e4f35fe910_0 .net "WRITE", 0 0, o0x7f4ed732a2e8;  alias, 0 drivers
+E_0x55e4f35e1490 .event posedge, v0x55e4f35fe150_0;
+L_0x55e4f35ff250 .part v0x55e4f35fe6b0_0, 0, 1;
+L_0x55e4f35ff350 .part v0x55e4f35fe6b0_0, 1, 1;
+L_0x55e4f35ff420 .part v0x55e4f35fe6b0_0, 2, 1;
+L_0x55e4f35ff4c0 .part v0x55e4f35fe6b0_0, 3, 1;
+    .scope S_0x55e4f35e4030;
+T_0 ;
+    %wait E_0x55e4f35e1490;
+    %load/vec4 v0x55e4f35d2a30_0;
+    %ix/load 4, 0, 0;
+    %ix/load 5, 0, 0;
+    %flag_set/imm 4, 0;
+    %assign/vec4/off/d v0x55e4f35fe6b0_0, 4, 5;
+    %load/vec4 v0x55e4f35d2720_0;
+    %ix/load 4, 1, 0;
+    %ix/load 5, 0, 0;
+    %flag_set/imm 4, 0;
+    %assign/vec4/off/d v0x55e4f35fe6b0_0, 4, 5;
+    %load/vec4 v0x55e4f35d23e0_0;
+    %ix/load 4, 2, 0;
+    %ix/load 5, 0, 0;
+    %flag_set/imm 4, 0;
+    %assign/vec4/off/d v0x55e4f35fe6b0_0, 4, 5;
+    %load/vec4 v0x55e4f35fe040_0;
+    %ix/load 4, 3, 0;
+    %ix/load 5, 0, 0;
+    %flag_set/imm 4, 0;
+    %assign/vec4/off/d v0x55e4f35fe6b0_0, 4, 5;
+    %jmp T_0;
+    .thread T_0;
+    .scope S_0x55e4f35e3ea0;
+T_1 ;
+T_1.0 ;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v0x55e4f35fedf0_0, 0, 1;
+    %delay 5000, 0;
+    %load/vec4 v0x55e4f35fedf0_0;
+    %nor/r;
+    %store/vec4 v0x55e4f35fedf0_0, 0, 1;
+    %jmp T_1.0;
+    %end;
+    .thread T_1;
+    .scope S_0x55e4f35e3ea0;
+T_2 ;
+    %pushi/vec4 0, 0, 4;
+    %store/vec4 v0x55e4f35fed30_0, 0, 4;
+    %vpi_call 2 51 "$display", "btn: %b, led: %b", v0x55e4f35fed30_0, v0x55e4f35fefd0_0 {0 0 0};
+    %delay 10000, 0;
+    %pushi/vec4 5, 0, 4;
+    %store/vec4 v0x55e4f35fed30_0, 0, 4;
+    %vpi_call 2 53 "$display", "btn: %b, led: %b", v0x55e4f35fed30_0, v0x55e4f35fefd0_0 {0 0 0};
+    %delay 10000, 0;
+    %pushi/vec4 10, 0, 4;
+    %store/vec4 v0x55e4f35fed30_0, 0, 4;
+    %vpi_call 2 55 "$display", "btn: %b, led: %b", v0x55e4f35fed30_0, v0x55e4f35fefd0_0 {0 0 0};
+    %delay 10000, 0;
+    %pushi/vec4 15, 0, 4;
+    %store/vec4 v0x55e4f35fed30_0, 0, 4;
+    %vpi_call 2 57 "$display", "btn: %b, led: %b", v0x55e4f35fed30_0, v0x55e4f35fefd0_0 {0 0 0};
+    %delay 10000, 0;
+    %vpi_call 2 58 "$display", "btn: %b, led: %b", v0x55e4f35fed30_0, v0x55e4f35fefd0_0 {0 0 0};
+    %delay 20000, 0;
+    %vpi_call 2 60 "$finish" {0 0 0};
+    %end;
+    .thread T_2;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "example_tb.v";
+    "../example.v";

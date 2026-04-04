@@ -1,0 +1,39 @@
+#################################
+# iCEblink40 LP1K Demonstration Design
+# Family & Device:    iCE40LP1K
+# Package:            QN84
+#################################
+
+###IOSet List 22
+
+# Capacitive-sense buttons
+set_io -pullup yes BTN1 B22
+set_io -pullup yes BTN2 B21
+set_io -pullup yes BTN3 A27
+set_io -pullup yes BTN4 A26
+
+# LED outputs
+set_io LED1 A29
+set_io LED2 B20
+set_io LED3 B19
+set_io LED4 A25
+
+# 3.3 MHz clock input
+set_io CLK_3P3_MHZ A9
+
+# Digilent ADEPT2 USB interface
+set_io ASTB A12
+set_io DB[0] A20
+set_io DB[1] B15
+set_io DB[2] A19
+set_io DB[3] B14
+set_io DB[4] B13
+set_io DB[5] B12 	
+set_io DB[6] B11
+set_io DB[7] B10
+set_io DSTB A13
+set_io WAIT A16
+set_io WRITE A14 
+
+# SPI Flash enable control
+set_io SS_B B18
